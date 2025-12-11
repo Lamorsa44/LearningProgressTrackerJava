@@ -1,0 +1,19 @@
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.7.1'
+    testRuntimeOnly 'org.junit.vintage:junit-vintage-engine:5.7.1'
+    implementation 'com.h2database:h2:2.3.232'}
+
+sourceSets {
+    main {
+        java { srcDirs = ["src"] }
+        resources { srcDirs = ["src/resources"] }
+    }
+}
+
+test {
+    useJUnitPlatform()
+}
